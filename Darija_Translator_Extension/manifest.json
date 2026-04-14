@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Darija LLM Translator",
+  "version": "1.0",
+  "description": "Translates English text to Moroccan Darija via a local REST API.",
+  "permissions": [
+    "sidePanel",
+    "contextMenus",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8080/api/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Click to open Translator"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
